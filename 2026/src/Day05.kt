@@ -21,7 +21,7 @@ fun main() {
                 )
             return Integer.parseInt(nwNum)
         }
-        return Integer.parseInt( num.toString() + lbl)
+        return Integer.parseInt(num.toString() + lbl)
     }
 
     check(pressButton("3", 0) == 3)
@@ -94,7 +94,6 @@ fun main() {
         return numbers.keys.sum()
     }
 
-    val num = solveII(testInput)
     check(solveII(testInput) == 35332647)
 
     solveII(input).println()
