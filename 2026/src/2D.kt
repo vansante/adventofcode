@@ -3,6 +3,12 @@ data class Point2D(val x: Int, val y: Int) {
 
     operator fun plus(p: Point2D): Point2D = add(p)
 
+    fun midpoint(p: Point2D): Point2D? {
+        val sx = x + p.x
+        val sy = y + p.y
+        return if (sx % 2 == 0 && sy % 2 == 0) Point2D(sx / 2, sy / 2) else null
+    }
+
     fun neighbors4(): List<Point2D> = DIRS_4.map { this + it }
 
     fun neighbors8(): List<Point2D> = DIRS_8.map { this + it }
