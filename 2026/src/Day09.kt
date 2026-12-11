@@ -1,5 +1,3 @@
-import kotlin.math.sqrt
-
 fun main() {
     class Connections(val top: Boolean, val rgt: Boolean, val btm: Boolean, val lft: Boolean) {
         fun obstructed(): Boolean {
@@ -132,7 +130,6 @@ fun main() {
         .split("\n\n")
         .map { it -> it.split("\n") }
 
-    val test = solveI(testInputs[0])
     check(solveI(testInputs[0]) == 290521L)
     check(solveI(testInputs[1]) == 50104L)
     check(solveI(testInputs[2]) == 1853455L)
